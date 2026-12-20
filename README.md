@@ -3,11 +3,18 @@
 
 [LinkedIn](https://www.linkedin.com/in/somesh9/) · [Email](mailto:someshs.ce@gmail.com) · Open to full-time roles in Gurugram, Delhi NCR and Bengaluru
 
-I build software for education and voice interfaces. At Rixroent, I co-founded the company and built software for two very different users — students working through internships on **UniIntern** and schools managing attendance and assessments on **Unistha**.
+I build Python services for education platforms and voice assistants. I’m especially interested in how a system keeps track of context, whether that means a student’s enrolment or the previous turn in a conversation.
 
-At WhisprTech, I worked on the early backend for **Airaa**, connecting speech recognition, language models, conversation memory and synthesized speech. That experience shaped a question I still enjoy working on. How can a voice assistant follow a conversation without making the speaker wait?
+## Products I’ve worked on
 
-## Explore my code
+| Product | My contribution |
+| --- | --- |
+| [UniIntern](https://uniintern.in) · Rixroent | I co-founded Rixroent and built student and admin workflows connecting enrolment and payments to offer letters, attendance records and completion reports. |
+| [Unistha](https://unistha.com) · Rixroent | I used Django REST Framework and separate PostgreSQL schemas to keep each school’s data isolated across attendance, assessments and fees. |
+| Airaa · WhisprTech | I worked on the early voice backend, connecting transcription, language model inference, memory retrieval and speech synthesis. |
+| AFM Solutions · Freelance | I built and handed over the first version of a Saudi client’s website using Next.js and TypeScript. A different vendor handled later changes. |
+
+## Personal projects · public code
 
 | Project | A good place to start |
 | --- | --- |
