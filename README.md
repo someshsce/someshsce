@@ -7,9 +7,11 @@ I build Python services for education platforms and voice assistants. I’m espe
 
 ## Products I’ve worked on
 
+I started Rixroent with a founding partner. I lead engineering and handle company paperwork, while my partner runs operations.
+
 | Product | My contribution |
 | --- | --- |
-| [UniIntern](https://uniintern.in) · Rixroent | I co-founded Rixroent and built student and admin workflows connecting enrolment and payments to offer letters, attendance records and completion reports. |
+| [UniIntern](https://uniintern.in) · Rixroent | As Founder & AI Engineer at Rixroent, I built student and admin workflows connecting enrolment and payments to offer letters, attendance records and completion reports. |
 | [Unistha](https://unistha.com) · Rixroent | I used Django REST Framework and separate PostgreSQL schemas to keep each school’s data isolated across attendance, assessments and fees. |
 | Airaa · WhisprTech | I worked on the early voice backend, connecting transcription, language model inference, memory retrieval and speech synthesis. |
 | AFM Solutions · Freelance | I built and handed over the first version of a Saudi client’s website using Next.js and TypeScript. A different vendor handled later changes. |
