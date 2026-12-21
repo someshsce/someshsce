@@ -13,8 +13,8 @@ I started Rixroent with a partner and lead the engineering work. My partner runs
 - **[UniIntern](https://uniintern.in)** — I built student and admin workflows that connect enrolment and payments to offer letters, attendance records and completion reports.
 - **[Unistha](https://unistha.com)** — I used Django REST Framework and separate PostgreSQL schemas to isolate each school's attendance, assessment and fee records.
 
-**AI Engineer · WhisprTech**  
-I worked on the early backend for Airaa, the predecessor to Yashvika. My work connected speech recognition, language model inference, conversation memory and speech synthesis.
+**AI Engineer · WhisprTech · CTO at departure**  
+I contributed to the early voice assistant backend and cloud infrastructure for Airaa, the predecessor to Yashvika.
 
 **Freelance · AFM Solutions**  
 I built and handed over the first version of a Saudi client's website in Next.js and TypeScript. Another vendor handled subsequent changes.
